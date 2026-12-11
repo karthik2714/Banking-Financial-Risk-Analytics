@@ -1,0 +1,112 @@
+# Banking Financial Risk Analytics Platform
+
+## Project Overview
+
+This project demonstrates an end-to-end Banking and Financial Risk Analytics solution.
+
+The objective is to generate banking datasets, clean and transform data, create dashboards, and provide business insights using Python, Excel, Power BI, and GitHub.
+
+---
+
+## Technologies Used
+
+- Python
+- Pandas
+- Faker
+- OpenPyXL
+- Microsoft Excel
+- Power BI
+- GitHub
+
+---
+
+## Project Workflow
+
+1. Generate synthetic banking datasets using Python.
+2. Export datasets into a multi-sheet Excel workbook.
+3. Clean and transform data using Excel.
+4. Build a Power BI dashboard.
+5. Publish project files through GitHub.
+
+---
+
+## Dataset Description
+
+### Customer_Details
+
+Contains customer demographic and employment information.
+
+### Loan_Applications
+
+Contains loan type, amount, interest rate, and application status.
+
+### Repayment_History
+
+Contains repayment schedules and payment information.
+
+### Branch_Details
+
+Contains branch location and regional information.
+
+---
+
+## Key Metrics
+
+- Total Customers
+- Total Loans
+- Total Loan Amount
+- Average Loan Amount
+- Total Outstanding Amount
+- High Risk Accounts
+
+---
+
+## Power BI Dashboard Pages
+
+### Executive Financial Overview
+
+- Total Customers
+- Total Loans
+- Total Loan Amount
+- Outstanding Amount
+- Average Loan Amount
+
+### Loan Portfolio Analysis
+
+- Loan Distribution by Type
+- Loan Amount by Branch
+- Loan Status Analysis
+
+### Repayment & Risk Analysis
+
+- Risk Category Distribution
+- Outstanding Amount Analysis
+- Repayment Performance
+
+---
+
+## Files Included
+
+```text
+Python/
+    generate_banking_data.py
+
+Excel/
+    Banking_Risk_Analysis_Raw.xlsx
+    Banking_Risk_Analysis_Final.xlsx
+
+PowerBI/
+    Banking_Risk_Dashboard.pbix
+
+Documentation/
+    Data_Cleaning_Log.md
+    Business_Insights.md
+    Project_Requirements.md
+```
+
+---
+
+## Author
+
+Neha Sri karthik Allam
+Banking & Financial Risk Analytics Capstone Project
